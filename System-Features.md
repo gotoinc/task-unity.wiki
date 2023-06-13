@@ -1,7 +1,7 @@
 ## Features list
-### [User Management]([FEATURE] User-Management)
-### [User Account Management]([FEATURE] User-Account-Management)
-### [Task Management]([FEATURE] Task-Management)
+### [User Management]([FEATURE]-User-Management)
+### [User Account Management]([FEATURE]-User-Account-Management)
+### [Task Management]([FEATURE]-Task-Management)
 
 ## How features are documented:
 
