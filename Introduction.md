@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## Project overview
 
 "TaskUnity" is a modern task management application aimed at providing an efficient and streamlined platform for individuals and teams to organize, manage, and collaborate on their projects. This application intends to compete with other to-do applications in the market by offering innovative features and user-centric design.
