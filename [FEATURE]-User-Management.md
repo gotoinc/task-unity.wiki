@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## Feature Overview
 
 ### Description and Priority
