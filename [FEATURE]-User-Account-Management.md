@@ -1,35 +1,37 @@
-## Description and Priority:
+## Description and Priority
+**User Account Management** is a vital feature of TaskUnity, allowing users to create, access, modify, and delete their own accounts. It offers users the ability to sign up, log in, edit their profiles, and delete their accounts if desired. In this context, the User Account Management feature addresses individual users' control over their account and profile data.
 
-The "Task Management" feature in TaskUnity allows users to create, update, and delete tasks. Users can organize tasks into projects or categories, assign due dates, and collaborate with others. This feature is of high priority as it forms the core functionality of the application, enabling users to manage their tasks effectively and stay organized.
+This feature has a high priority due to its central role in enabling user interactions within the application. Without a well-structured and secure User Account Management system, the overall user experience and security of the application would be significantly compromised. It serves as the backbone for user-based operations and as such, it's one of the first features that needs to be implemented in the development process.
 
-## Stakeholders:
+The success of this feature is crucial as it not only influences user satisfaction but also impacts other features, such as Task Management, Task Assignment, and Collaboration. Therefore, careful planning and rigorous testing are essential to ensure its robustness and reliability.
 
-- Users: Individuals who utilize TaskUnity to manage their tasks and projects.
-- Administrators: System administrators responsible for maintaining the application and managing user access.
+## Stakeholders
 
-## Non-functional Requirements:
+- Users: They have the ability to manage their own profiles, including creating a new account, logging in, editing profile details, and deleting their account.
+- Administrators: They may need access to user data for support purposes or to handle administrative tasks.
+- Developers: They will design, implement, and maintain the User Account Management system.
 
-- Performance: The system should provide fast and responsive task management functionalities to ensure a smooth user experience, even with a large number of tasks and projects.
-- Scalability: The application should be able to handle a growing number of users and tasks without compromising performance.
-- Reliability: Task data and changes should be reliably stored and synchronized across devices and accessible to authorized users.
-- Security: User task data should be protected using appropriate security measures to prevent unauthorized access or data breaches.
+## Non-functional Requirements
 
-## Acceptance Criteria:
+- Security: User passwords should be hashed and salted, and any personal user information should be encrypted when stored or transmitted.
+- Usability: The user interface for account management should be intuitive and user-friendly.
+- Performance: The system should handle user requests swiftly to provide a seamless experience.
+- Availability: The User Account Management system should be highly available to ensure users can access their accounts anytime.
 
-- Users can create tasks with a title, description, due date, and other relevant details.
-- Tasks can be updated, allowing users to modify task properties such as title, description, due date, and completion status.
-- Users can delete tasks, ensuring that removed tasks are permanently removed from the system.
-- Tasks can be organized into projects or categories, providing users with the ability to group related tasks together.
-- Users can search for tasks using keywords or specific criteria, allowing for efficient task retrieval.
-- Collaboration features enable users to share tasks and collaborate with others on shared tasks.
-- The task management functionality should be responsive, performant, and secure.
+## Acceptance Criteria
+
+- A new user can register for an account using a valid email address and password.
+- A user can log into their account using their credentials.
+- A logged-in user can edit their own profile information.
+- A user can request a password reset if they forget their password.
+- A user can delete their own account.
 
 ## Detailed requirements
 
-### [Design Inspirations](./Task-Management/Design-Inspirations)
+### [Design Inspirations](./User-Account-Management/Design-Inspirations)
 
-### [Data Requirements](./Task-Management/Data-Requirements)
+### [Data Requirements](./User-Account-Management/Data-Requirements)
 
-### [BE Requirements](./Task-Management/BE-Requirements)
+### [BE Requirements](./User-Account-Management/BE-Requirements)
 
-### [FE Requirements](./Task-Management/FE-Requirements)
+### [FE Requirements](./User-Account-Management/FE-Requirements)
